@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://5cadn6di8uha"]
+
+[ext_resource type="Script" uid="uid://qyhlbc17kv3s" path="res://Scripts/character_body_2d.gd" id="1_kci33"]
+[ext_resource type="Texture2D" uid="uid://cpl1464iatiwm" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/07-Attack/Attack 01.png" id="2_y3f44"]
+[ext_resource type="Texture2D" uid="uid://4qc44pbsupjm" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/07-Attack/Attack 02.png" id="3_l7fiq"]
+[ext_resource type="Texture2D" uid="uid://gunte5i10fj3" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/07-Attack/Attack 03.png" id="4_n86h3"]
+[ext_resource type="Texture2D" uid="uid://c7xe0tp5umwx3" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/07-Attack/Attack 04.png" id="5_t4j0u"]
+[ext_resource type="Texture2D" uid="uid://di6p41b2r78vn" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/04-Fall/Fall 01.png" id="6_ov1kq"]
+[ext_resource type="Texture2D" uid="uid://bqus1ngkbrkfj" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 01.png" id="7_aekp8"]
+[ext_resource type="Texture2D" uid="uid://bj8wl0fee3fui" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 02.png" id="8_0ug4e"]
+[ext_resource type="Texture2D" uid="uid://uboxgl5q5teq" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 03.png" id="9_pkp85"]
+[ext_resource type="Texture2D" uid="uid://bd3j03p0c8f7m" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 04.png" id="10_7lnwg"]
+[ext_resource type="Texture2D" uid="uid://dinl56b5uj0vv" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 05.png" id="11_sdrge"]
+[ext_resource type="Texture2D" uid="uid://bf6u67pcyfggp" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 06.png" id="12_1u04j"]
+[ext_resource type="Texture2D" uid="uid://l4v5j251rc7v" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 07.png" id="13_5wygv"]
+[ext_resource type="Texture2D" uid="uid://0vlutkt3gx5g" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 08.png" id="14_dbcxt"]
+[ext_resource type="Texture2D" uid="uid://be2id4w1s6bjj" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 09.png" id="15_kfn0d"]
+[ext_resource type="Texture2D" uid="uid://dccjxxkpi8fcb" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/02-Run/Run 01.png" id="16_b0rc6"]
+[ext_resource type="Texture2D" uid="uid://dug4g6am7m880" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/02-Run/Run 02.png" id="17_1r6mc"]
+[ext_resource type="Texture2D" uid="uid://bpyeina5xlsmj" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/02-Run/Run 03.png" id="18_e186y"]
+[ext_resource type="Texture2D" uid="uid://dqbfrf4q8t8kj" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/02-Run/Run 04.png" id="19_vogrw"]
+[ext_resource type="Texture2D" uid="uid://dm63m2q0gdqb2" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/02-Run/Run 05.png" id="20_16v3x"]
+[ext_resource type="Texture2D" uid="uid://bxsuidcui27me" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Crabby/02-Run/Run 06.png" id="21_wgdve"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5f2lw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_y3f44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_l7fiq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_n86h3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_t4j0u")
+}],
+"loop": 1,
+"name": &"Attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_ov1kq")
+}],
+"loop": 1,
+"name": &"Fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_aekp8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0ug4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_pkp85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_7lnwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_sdrge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_1u04j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5wygv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_dbcxt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_kfn0d")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_b0rc6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1r6mc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_e186y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_vogrw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_16v3x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_wgdve")
+}],
+"loop": 1,
+"name": &"Run",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5f2lw"]
+size = Vector2(35, 23)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lg0lk"]
+size = Vector2(14, 11)
+
+[node name="enemigo_cangrejo" type="CharacterBody2D" unique_id=199869891]
+script = ExtResource("1_kci33")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2140488088]
+sprite_frames = SubResource("SpriteFrames_5f2lw")
+animation = &"Run"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=623986277]
+position = Vector2(0.5, 1.5)
+shape = SubResource("RectangleShape2D_5f2lw")
+
+[node name="DetectorBorde" type="RayCast2D" parent="." unique_id=959785243]
+target_position = Vector2(2, 7)
+
+[node name="ZonaMuerte" type="Area2D" parent="." unique_id=675713365]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaMuerte" unique_id=1067427473]
+shape = SubResource("RectangleShape2D_lg0lk")

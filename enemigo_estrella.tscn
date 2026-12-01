@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://nan25yot51lp"]
+
+[ext_resource type="Script" uid="uid://cy8mgtrq4gy74" path="res://enemigo_estrella.gd" id="1_weans"]
+[ext_resource type="Texture2D" uid="uid://bilq7rj423cdp" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/07-Attack/Attack 01.png" id="2_he5gx"]
+[ext_resource type="Texture2D" uid="uid://hfivgj5j3lyc" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/07-Attack/Attack 02.png" id="3_etihf"]
+[ext_resource type="Texture2D" uid="uid://j885a8mgd4m7" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/07-Attack/Attack 03.png" id="4_npuux"]
+[ext_resource type="Texture2D" uid="uid://by7cjeowku5mq" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/07-Attack/Attack 04.png" id="5_rnw6g"]
+[ext_resource type="Texture2D" uid="uid://sp4svrrokwkp" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/09-Dead Hit/Dead Hit 01.png" id="6_yg3ti"]
+[ext_resource type="Texture2D" uid="uid://tyf1pv6lmevq" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/09-Dead Hit/Dead Hit 02.png" id="7_l3wg7"]
+[ext_resource type="Texture2D" uid="uid://yldqgsfjw7fi" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/09-Dead Hit/Dead Hit 03.png" id="8_85g01"]
+[ext_resource type="Texture2D" uid="uid://drpqer8qkx8rn" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/09-Dead Hit/Dead Hit 04.png" id="9_pmwf4"]
+[ext_resource type="Texture2D" uid="uid://cquprr11rmsof" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 01.png" id="10_rexlg"]
+[ext_resource type="Texture2D" uid="uid://71c8654eoydp" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 02.png" id="11_osjik"]
+[ext_resource type="Texture2D" uid="uid://cyvgchmj76lpu" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 03.png" id="12_vv53u"]
+[ext_resource type="Texture2D" uid="uid://m0sgbqo0pwo5" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 04.png" id="13_pim0a"]
+[ext_resource type="Texture2D" uid="uid://bbwnce1vi363g" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 05.png" id="14_etuou"]
+[ext_resource type="Texture2D" uid="uid://c4w30h12aadvh" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 06.png" id="15_ba6nv"]
+[ext_resource type="Texture2D" uid="uid://cgo348i8tm7ls" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 07.png" id="16_qktnk"]
+[ext_resource type="Texture2D" uid="uid://ds13sxmufbp10" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 08.png" id="17_ekd13"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_48nw6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_he5gx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_etihf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_npuux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rnw6g")
+}],
+"loop": 1,
+"name": &"Attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_yg3ti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_l3wg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_85g01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_pmwf4")
+}],
+"loop": 1,
+"name": &"DeadHit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_rexlg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_osjik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_vv53u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_pim0a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_etuou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ba6nv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_qktnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ekd13")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5f2lw"]
+radius = 14.3178215
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lg0lk"]
+radius = 83.02409
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jw00m"]
+radius = 20.024984
+
+[node name="enemigo_estrella" type="CharacterBody2D" unique_id=2109289032]
+script = ExtResource("1_weans")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=921692269]
+sprite_frames = SubResource("SpriteFrames_48nw6")
+animation = &"DeadHit"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1409049225]
+shape = SubResource("CircleShape2D_5f2lw")
+
+[node name="Vision" type="Area2D" parent="." unique_id=1857992518]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vision" unique_id=2126571260]
+shape = SubResource("CircleShape2D_lg0lk")
+
+[node name="ZonaMuerte" type="Area2D" parent="." unique_id=1918462220]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaMuerte" unique_id=341608994]
+shape = SubResource("CircleShape2D_jw00m")

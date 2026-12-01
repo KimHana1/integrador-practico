@@ -175,5 +175,14 @@ func morir() -> void:
 	murio.emit()
 
 
+func matar() -> void:
+	if muerto:
+		return
+
+	vida = 0
+	vida_cambiada.emit(vida, vida_maxima)
+	morir()
+
+
 func dar_espada() -> void:
 	tiene_espada = true

@@ -5,8 +5,16 @@
 [ext_resource type="Texture2D" uid="uid://d32udfeu5kfd0" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Additional Water.png" id="3_oc4j7"]
 [ext_resource type="Texture2D" uid="uid://43y7imd8ys50" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Objects/Spikes/Spikes.png" id="4_lrvun"]
 [ext_resource type="PackedScene" uid="uid://qdwdldv54k4" path="res://Escenas/player.tscn" id="5_bm0a4"]
-[ext_resource type="PackedScene" uid="uid://nan25yot51lp" path="res://enemigo_estrella.tscn" id="5_oc4j7"]
-[ext_resource type="PackedScene" uid="uid://5cadn6di8uha" path="res://Escenas/enemigo_cangrejo.tscn" id="7_lrvun"]
+[ext_resource type="Texture2D" uid="uid://dash0gmqsha2t" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/BG Image.png" id="6_josvc"]
+[ext_resource type="Texture2D" uid="uid://dprwdurd6ihks" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Big Clouds.png" id="7_mg350"]
+[ext_resource type="Texture2D" uid="uid://cgabb8ovm8m7x" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Small Cloud 1.png" id="8_224ea"]
+[ext_resource type="Texture2D" uid="uid://b1bduc12raadr" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Small Cloud 2.png" id="9_g5ama"]
+[ext_resource type="Texture2D" uid="uid://8btse0nqbb5p" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Small Cloud 3.png" id="10_ysqb0"]
+[ext_resource type="Texture2D" uid="uid://b3sc6jc5wkco4" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Water Reflect Big 01.png" id="11_cwtf5"]
+[ext_resource type="Texture2D" uid="uid://ydnoo7ee63qk" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Water Reflect Big 02.png" id="12_cwnen"]
+[ext_resource type="Texture2D" uid="uid://b6obynyb6d712" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Water Reflect Big 03.png" id="13_1myp5"]
+[ext_resource type="Texture2D" uid="uid://ccp02ls0nfchp" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Water Reflect Big 04.png" id="14_rdmjs"]
+[ext_resource type="Texture2D" uid="uid://djau1f7thlh1c" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Water Reflect Medium 02.png" id="15_q6ogg"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dn2dg"]
 texture = ExtResource("1_nl0sm")
@@ -1168,14 +1176,114 @@ sources/2 = SubResource("TileSetAtlasSource_gmndn")
 sources/4 = SubResource("TileSetAtlasSource_dgpaj")
 
 [node name="TileMapLayer" type="TileMapLayer" unique_id=389402204]
+z_index = 1
 tile_map_data = PackedByteArray("AAAAAA8AAAAAAAAAAAAAABAAAAAAAAEAAAAAABEAAAAAAAEAAAABABAAAAABAAEAAAABABEAAAABAAEAAAACABEAAAABAAEAAAADABEAAAABAAEAAAAEABEAAAABAAEAAAAFABEAAAABAAEAAAAGABEAAAABAAEAAAAHABEAAAABAAEAAAAIABEAAAABAAEAAAAJABEAAAABAAEAAAAJABAAAAABAAEAAAAJAA8AAAAAAAEAAAAJAA4AAAAAAAEAAAAJAA0AAAAAAAEAAAAJAAwAAAAAAAEAAAAKAAwAAAABAAEAAAALAAwAAAABAAEAAAAMAAwAAAAFAAEAAAACABAAAAABAAEAAAADABAAAAABAAEAAAAEABAAAAABAAEAAAAFABAAAAABAAEAAAAGABAAAAABAAEAAAAHABAAAAABAAEAAAAIABAAAAABAAEAAAAKAA0AAAABAAEAAAAKAA4AAAANAAEAAAAKAA8AAAANAAIAAAAKABAAAAABAAEAAAAKABEAAAABAAEAAAALAA0AAAABAAEAAAALAA4AAAAOAAEAAAALAA8AAAAOAAIAAAALABAAAAABAAEAAAALABEAAAABAAEAAAAMAA0AAAAFAAEAAAAMAA4AAAAFAAEAAAAMAA8AAAAFAAEAAAAMABAAAAAFAAEAAAAMABEAAAAFAAEAAAALAAsAAAAEAAAAAAAKAAsAAAAEAAAAAAAJAAsAAAAAAAAAAAAIAA8AAAAFAAAAAAAHAA8AAAAEAAAAAAAGAA8AAAAEAAAAAAAFAA8AAAAEAAAAAAAEAA8AAAAEAAAAAAADAA8AAAAEAAAAAAACAA8AAAAEAAAAAAABAA8AAAAEAAAAAAAPAAkAAAAIAAAAAAAQAAkAAAAJAAAAAAAPAAoAAAAIAAUAAAAQAAoAAAAJAAUAAAAOABEABAAAAAEAAAAPABEABAABAAEAAAAQABEABAAAAAEAAAARABEABAABAAEAAAATABEABAABAAEAAAAVABEABAABAAEAAAASABEABAAAAAEAAAAUABEABAAAAAEAAAATAAwAAAAIAAUAAAAUAAwAAAAgAAkAAAAVAAwAAAAfAAkAAAATAAkAAAAAAAAAAAAUAAkAAAAfAAYAAAAVAAkAAAAfAAYAAAAWAAkAAAAfAAYAAAAXAAkAAAAfAAYAAAAYAAkAAAAfAAYAAAAZAAkAAAAfAAYAAAAaAAkAAAAgAAYAAAAaAAoAAAAPAAAAAAAaAAsAAAAOAAYAAAAaAAwAAAAOAAcAAAAaAA0AAAAOAAgAAAAbAA4AAAAPAAIAAAAcAA4AAAAeAAYAAAAdAA4AAAAeAAYAAAAeAA4AAAAeAAYAAAAfAA4AAAAeAAYAAAAWAAwAAAAfAAkAAAAXAAwAAAAfAAkAAAAYAA0AAAAeAAcAAAAYAA4AAAAeAAcAAAAYAA8AAAAeAAcAAAAYABAAAAAeAAcAAAAZABAAAAADAAMAAAAaABAAAAADAAMAAAAbABAAAAADAAMAAAAcABAAAAAMAAAAAAAdABAAAAANAAAAAAAeABAAAAAOAAAAAAAYABEAAAAAAAQAAAAZABEAAAACAAUAAAAaABEAAAACAAUAAAAbABEAAAACAAUAAAAcABEAAAACAAUAAAAdABEAAAACAAUAAAAeABEAAAACAAUAAAAfABEAAAACAAUAAAATAA8AAAAIAAgAAAAUAA8AAAAJAAgAAAAPAA4AAAAIAAgAAAAPAA8AAAAIAAkAAAAQAA4AAAAJAAgAAAAQAA8AAAAJAAkAAAAZAA8AAAAZAAgAAAAaAA8AAAAaAAgAAAATAAoAAAAAAAIAAAAUAAoAAAABAAEAAAAVAAoAAAANAAEAAAAWAAoAAAAOAAEAAAAXAAoAAAACAAQAAAAYAAoAAAADAAQAAAAXAAsAAAACAAQAAAAYAAsAAAADAAQAAAAVAAsAAAANAAIAAAAWAAsAAAAOAAIAAAATAAsAAAAAAAIAAAAUAAsAAAACAAQAAAAZAAoAAAAEAAQAAAAZAAsAAAANAAYAAAAZAAwAAAANAAcAAAAZAA0AAAANAAgAAAAZAA4AAAANAAkAAAAaAA4AAAAOAAkAAAAYAAwAAAANAAAAAAAbAAoAAAAJAAEAAAAbAAkAAAAFAAAAAAAbAAsAAAAFAAIAAAAbAAwAAAAFAAMAAAAbAA0AAAAFAAIAAAAcAA8AAAANAAAAAAAdAA8AAAAOAAAAAAAeAA8AAAAPAAAAAAAfAA8AAAAPAAAAAAAbAA8AAAAMAAAAAAAfABAAAAAPAAAAAAAMAAsAAAAFAAAAAAAMABIAAAAFAAEAAAANABEABAABAAEAAAAWABEABAABAAEAAAAXABEABAABAAEAAAA=")
 tile_set = SubResource("TileSet_5f2lw")
 
-[node name="enemigo_estrella" parent="." unique_id=2109289032 instance=ExtResource("5_oc4j7")]
-position = Vector2(387, 129)
+[node name="fondo" type="Parallax2D" parent="." unique_id=249713156]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(864, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="fondo" unique_id=2022073033]
+z_index = -1
+position = Vector2(265, 143)
+scale = Vector2(1.375, 2.265625)
+texture = ExtResource("6_josvc")
+
+[node name="Nube1" type="Parallax2D" parent="." unique_id=1015410885]
+z_index = -1
+scroll_scale = Vector2(0.15, 0.15)
+scroll_offset = Vector2(226, 59)
+repeat_size = Vector2(448, 0)
+autoscroll = Vector2(-2, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Nube1" unique_id=1284312391]
+texture = ExtResource("7_mg350")
+
+[node name="Nube2" type="Parallax2D" parent="." unique_id=306776741]
+scroll_scale = Vector2(0.2, 0.2)
+scroll_offset = Vector2(472, 97)
+repeat_size = Vector2(300, 0)
+autoscroll = Vector2(-5, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Nube2" unique_id=2097878713]
+texture = ExtResource("8_224ea")
+
+[node name="Nube3" type="Parallax2D" parent="." unique_id=1050026251]
+scroll_scale = Vector2(0.25, 0.25)
+scroll_offset = Vector2(470, 76)
+repeat_size = Vector2(300, 0)
+autoscroll = Vector2(-8, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Nube3" unique_id=1534207325]
+texture = ExtResource("9_g5ama")
+
+[node name="Nube4" type="Parallax2D" parent="." unique_id=1366952434]
+scroll_scale = Vector2(0.3, 0.3)
+scroll_offset = Vector2(72, 120)
+repeat_size = Vector2(500, 0)
+autoscroll = Vector2(-1, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Nube4" unique_id=1940281047]
+texture = ExtResource("10_ysqb0")
+
+[node name="Agua1" type="Parallax2D" parent="." unique_id=1068207326]
+z_index = -1
+scroll_scale = Vector2(0.5, 0.5)
+scroll_offset = Vector2(-73, 204)
+repeat_size = Vector2(170, 0)
+autoscroll = Vector2(-1.5, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Agua1" unique_id=1374008871]
+texture = ExtResource("11_cwtf5")
+
+[node name="Agua2" type="Parallax2D" parent="." unique_id=1548856481]
+z_index = -1
+scroll_scale = Vector2(0.6, 0.6)
+scroll_offset = Vector2(-12, 207)
+repeat_size = Vector2(250, 0)
+autoscroll = Vector2(-1, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Agua2" unique_id=1935706680]
+texture = ExtResource("12_cwnen")
+
+[node name="Agua3" type="Parallax2D" parent="." unique_id=1879718486]
+z_index = -1
+scroll_scale = Vector2(0.7, 0.7)
+scroll_offset = Vector2(-218, 227)
+repeat_size = Vector2(330, 0)
+autoscroll = Vector2(-2, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Agua3" unique_id=1139697498]
+texture = ExtResource("13_1myp5")
+
+[node name="Agua4" type="Parallax2D" parent="." unique_id=400698464]
+z_index = -1
+scroll_scale = Vector2(0.8, 0.8)
+scroll_offset = Vector2(296, 259)
+autoscroll = Vector2(1, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Agua4" unique_id=1359285071]
+texture = ExtResource("14_rdmjs")
+
+[node name="Agua5" type="Parallax2D" parent="." unique_id=1140388228]
+z_index = -1
+scroll_scale = Vector2(0.9, 0.9)
+scroll_offset = Vector2(-406, 268)
+repeat_size = Vector2(400, 0)
+autoscroll = Vector2(1.5, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Agua5" unique_id=663200961]
+texture = ExtResource("15_q6ogg")
 
 [node name="Player" parent="." unique_id=2049399077 instance=ExtResource("5_bm0a4")]
-position = Vector2(18, 229)
-
-[node name="enemigo_cangrejo" parent="." unique_id=199869891 instance=ExtResource("7_lrvun")]
-position = Vector2(127, 230)
+position = Vector2(13, 228)

@@ -109,7 +109,7 @@ animations = [{
 size = Vector2(35, 23)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lg0lk"]
-size = Vector2(14, 11)
+size = Vector2(45, 24)
 
 [node name="enemigo_cangrejo" type="CharacterBody2D" unique_id=199869891]
 script = ExtResource("1_kci33")
@@ -128,4 +128,5 @@ target_position = Vector2(2, 7)
 [node name="ZonaMuerte" type="Area2D" parent="." unique_id=675713365]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaMuerte" unique_id=1067427473]
+position = Vector2(0.5, 0)
 shape = SubResource("RectangleShape2D_lg0lk")

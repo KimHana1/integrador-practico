@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cmwdw8kgbef6b"]
+
+[ext_resource type="Script" uid="uid://dlfu3186unlep" path="res://node_2d.gd" id="1_epypp"]
+[ext_resource type="Texture2D" uid="uid://blrhdq5upqmto" path="res://assets/FondoMenu/Captura de pantalla 2026-12-03 171120.png" id="2_0hol4"]
+[ext_resource type="FontFile" uid="uid://mxukuvyjssp8" path="res://assets/Treasure Hunters/Wood and Paper UI/Tipografia/Pirate Kids.otf" id="3_q6r6c"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_5f2lw"]
+font = ExtResource("3_q6r6c")
+font_size = 21
+font_color = Color(0.04208263, 0.06925573, 0.083873294, 1)
+
+[node name="MenuPrincipal" type="Control" unique_id=1321892303]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_epypp")
+escena_juego = "uid://cmyxmqdjcmwb3"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=858171616]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_0hol4")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1008274890]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 112.0
+offset_right = 298.0
+offset_bottom = 228.0
+theme_override_constants/separation = 13
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=632595105]
+layout_mode = 2
+text = "Enfermedad pirata"
+label_settings = SubResource("LabelSettings_5f2lw")
+
+[node name="Jugar" type="Button" parent="VBoxContainer" unique_id=910906590]
+layout_mode = 2
+text = "Jugar"
+
+[node name="Salir" type="Button" parent="VBoxContainer" unique_id=581759509]
+layout_mode = 2
+text = "Salir"

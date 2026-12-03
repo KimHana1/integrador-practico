@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://nan25yot51lp"]
 
-[ext_resource type="Script" uid="uid://cy8mgtrq4gy74" path="res://enemigo_estrella.gd" id="1_weans"]
+[ext_resource type="Script" uid="uid://cy8mgtrq4gy74" path="res://Scripts/enemigo_estrella.gd" id="1_weans"]
 [ext_resource type="Texture2D" uid="uid://bilq7rj423cdp" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/07-Attack/Attack 01.png" id="2_he5gx"]
 [ext_resource type="Texture2D" uid="uid://hfivgj5j3lyc" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/07-Attack/Attack 02.png" id="3_etihf"]
 [ext_resource type="Texture2D" uid="uid://j885a8mgd4m7" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/07-Attack/Attack 03.png" id="4_npuux"]

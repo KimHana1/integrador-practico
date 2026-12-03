@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://rtwx5wvqjfai"]
+
+[ext_resource type="Script" uid="uid://dkke1own44myj" path="res://Scripts/node_2d.gd" id="1_gijky"]
+[ext_resource type="Texture2D" uid="uid://43y7imd8ys50" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Objects/Spikes/Spikes.png" id="2_sg5wd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5f2lw"]
+size = Vector2(20, 13.505979)
+
+[node name="Node2D" type="Area2D" unique_id=1833398079]
+script = ExtResource("1_gijky")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=690042081]
+texture = ExtResource("2_sg5wd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1705845132]
+position = Vector2(0, 5.5568123)
+rotation = 3.1415927
+scale = Vector2(2.5566053, -1.7113625)
+shape = SubResource("RectangleShape2D_5f2lw")

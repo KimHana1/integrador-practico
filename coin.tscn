@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://4w1l52m670rc"]
+
+[ext_resource type="Script" uid="uid://by6y5ncjm8lxf" path="res://Scripts/area_2d.gd" id="1_w14il"]
+[ext_resource type="Texture2D" uid="uid://cv2kyu6jwhgbo" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Gold Coin/01.png" id="2_h4etq"]
+[ext_resource type="Texture2D" uid="uid://e6bwijalbgjl" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Gold Coin/02.png" id="3_o4fra"]
+[ext_resource type="Texture2D" uid="uid://dp153k4dxobhh" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Gold Coin/03.png" id="4_te2np"]
+[ext_resource type="Texture2D" uid="uid://b51eavxhg2ve3" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Gold Coin/04.png" id="5_m1j4n"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5f2lw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_h4etq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_o4fra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_te2np")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_m1j4n")
+}],
+"loop": 1,
+"name": &"gira",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5f2lw"]
+radius = 8.0
+
+[node name="Area2D" type="Area2D" unique_id=719957458]
+script = ExtResource("1_w14il")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1480436707]
+sprite_frames = SubResource("SpriteFrames_5f2lw")
+animation = &"gira"
+frame_progress = 0.48431602
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1532930497]
+shape = SubResource("CircleShape2D_5f2lw")

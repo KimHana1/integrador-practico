@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cmyxmqdjcmwb3"]
+
+[ext_resource type="PackedScene" uid="uid://ccw5u4opk1m34" path="res://Escenas/Nivel1.tscn" id="1_s2ilj"]
+[ext_resource type="PackedScene" uid="uid://qdwdldv54k4" path="res://Escenas/player.tscn" id="2_ktoa8"]
+[ext_resource type="PackedScene" uid="uid://nan25yot51lp" path="res://Escenas/enemigo_estrella.tscn" id="3_1md0r"]
+[ext_resource type="PackedScene" uid="uid://5cadn6di8uha" path="res://Escenas/enemigo_cangrejo.tscn" id="4_n3qho"]
+[ext_resource type="Script" uid="uid://bpfirp0jdg0g7" path="res://Scripts/label.gd" id="5_l8mww"]
+[ext_resource type="PackedScene" uid="uid://cgwbjpsicjpxm" path="res://Escenas/Vendedor.tscn" id="6_b1m0k"]
+[ext_resource type="PackedScene" uid="uid://4w1l52m670rc" path="res://coin.tscn" id="7_nyv6x"]
+
+[node name="Main" type="Node2D" unique_id=1031845706]
+
+[node name="TileMapLayer" parent="." unique_id=389402204 instance=ExtResource("1_s2ilj")]
+
+[node name="Player" parent="." unique_id=2049399077 instance=ExtResource("2_ktoa8")]
+position = Vector2(-1443, 231)
+
+[node name="enemigo_estrella" parent="." unique_id=2109289032 instance=ExtResource("3_1md0r")]
+position = Vector2(257, 117)
+
+[node name="enemigo_cangrejo" parent="." unique_id=199869891 instance=ExtResource("4_n3qho")]
+position = Vector2(-1144, 226)
+velocidad = 100.0
+
+[node name="DetectorBorde" parent="enemigo_cangrejo" index="2" unique_id=959785243]
+position = Vector2(0, 4)
+target_position = Vector2(0, 9)
+
+[node name="enemigo_cangrejo2" parent="." unique_id=1619909777 instance=ExtResource("4_n3qho")]
+position = Vector2(-624, 387)
+velocidad = 100.0
+
+[node name="DetectorBorde" parent="enemigo_cangrejo2" index="2" unique_id=959785243]
+position = Vector2(0, 4)
+target_position = Vector2(0, 9)
+
+[node name="enemigo_cangrejo3" parent="." unique_id=970479245 instance=ExtResource("4_n3qho")]
+position = Vector2(-310, 209)
+velocidad = 100.0
+
+[node name="DetectorBorde" parent="enemigo_cangrejo3" index="2" unique_id=959785243]
+position = Vector2(0, 4)
+target_position = Vector2(0, 9)
+
+[node name="cangrejo" type="Node" parent="." unique_id=1792404314]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=481783847]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=2133153162 node_paths=PackedStringArray("jugador")]
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("5_l8mww")
+jugador = NodePath("../../Player")
+
+[node name="CharacterBody2D" parent="." unique_id=1732871231 instance=ExtResource("6_b1m0k")]
+position = Vector2(-1382, 227)
+scale = Vector2(1.1243364, 1)
+
+[node name="Area2D" parent="." unique_id=719957458 instance=ExtResource("7_nyv6x")]
+position = Vector2(-1199, 160)
+
+[node name="Area2D2" parent="." unique_id=606471964 instance=ExtResource("7_nyv6x")]
+position = Vector2(-781, 127)
+
+[node name="Area2D3" parent="." unique_id=1237769375 instance=ExtResource("7_nyv6x")]
+position = Vector2(-664, 385)
+
+[node name="Area2D4" parent="." unique_id=1407380643 instance=ExtResource("7_nyv6x")]
+position = Vector2(358, 224)
+
+[node name="Area2D5" parent="." unique_id=1116756746 instance=ExtResource("7_nyv6x")]
+position = Vector2(798, 152)
+
+[editable path="enemigo_cangrejo"]
+[editable path="enemigo_cangrejo2"]
+[editable path="enemigo_cangrejo3"]

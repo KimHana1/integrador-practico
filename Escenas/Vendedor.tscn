@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://cgwbjpsicjpxm"]
+
+[ext_resource type="Script" uid="uid://bnk7ni5cv067v" path="res://Scripts/vendedor.gd" id="1_3oqtm"]
+[ext_resource type="Texture2D" uid="uid://c730hy8imggcb" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/01-Idle/Idle 01.png" id="1_baw6f"]
+[ext_resource type="Texture2D" uid="uid://cv71u7bj5eobf" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/01-Idle/Idle 02.png" id="2_plu65"]
+[ext_resource type="Texture2D" uid="uid://bc05nvfq1g2e0" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/01-Idle/Idle 03.png" id="3_e7sjs"]
+[ext_resource type="Texture2D" uid="uid://dx376xfp5bctb" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/01-Idle/Idle 04.png" id="4_1vkek"]
+[ext_resource type="Texture2D" uid="uid://debqadg0k2sdc" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/01-Idle/Idle 05.png" id="5_l0la0"]
+[ext_resource type="Texture2D" uid="uid://b3fosgsk115qe" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/01-Idle/Idle 06.png" id="6_hju48"]
+[ext_resource type="Texture2D" uid="uid://b6m2hlhohr8xp" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/01-Idle/Idle 07.png" id="7_7ubhf"]
+[ext_resource type="Texture2D" uid="uid://p4no3w61vh8m" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Fierce Tooth/01-Idle/Idle 08.png" id="8_p8u5p"]
+[ext_resource type="PackedScene" uid="uid://sgp7sfghwjwd" path="res://Escenas/globo_texto.tscn" id="10_7m8h1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5f2lw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_baw6f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_plu65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_e7sjs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1vkek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_l0la0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hju48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_7ubhf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_p8u5p")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lg0lk"]
+size = Vector2(29.23077, 20)
+
+[node name="CharacterBody2D" type="Area2D" unique_id=680314209]
+scale = Vector2(1.04, 1)
+script = ExtResource("1_3oqtm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=758373192]
+sprite_frames = SubResource("SpriteFrames_5f2lw")
+animation = &"Idle"
+frame_progress = 0.7927911
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1738189168]
+position = Vector2(-4.615385, 0)
+shape = SubResource("RectangleShape2D_lg0lk")
+
+[node name="Mensaje" type="Label" parent="." unique_id=2124302788]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="GloboTexto" parent="." unique_id=448097781 instance=ExtResource("10_7m8h1")]
+offset_left = -19.23077
+offset_top = -2.0
+offset_right = 20.76923
+offset_bottom = 48.0
+scale = Vector2(1.264214, 0.57272726)

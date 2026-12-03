@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://sgp7sfghwjwd"]
+
+[ext_resource type="Texture2D" uid="uid://cm487u2j3auyr" path="res://assets/Treasure Hunters/Wood and Paper UI/Sprites/Prefabs/4.png" id="1_b87ol"]
+[ext_resource type="Script" uid="uid://1dyyajfm1h4a" path="res://Scripts/globo_texto.gd" id="2_142xt"]
+[ext_resource type="FontFile" uid="uid://mxukuvyjssp8" path="res://assets/Treasure Hunters/Wood and Paper UI/Tipografia/Pirate Kids.otf" id="3_3wdja"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5f2lw"]
+content_margin_left = 14.0
+content_margin_top = 14.0
+content_margin_right = 14.0
+content_margin_bottom = 14.0
+texture = ExtResource("1_b87ol")
+texture_margin_left = 12.0
+texture_margin_top = 12.0
+texture_margin_right = 12.0
+texture_margin_bottom = 12.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_lg0lk"]
+font = ExtResource("3_3wdja")
+font_size = 11
+font_color = Color(0, 0, 0, 1)
+
+[node name="GloboTexto" type="PanelContainer" unique_id=448097781]
+z_index = 10
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.5833334, 1.56)
+theme_override_styles/panel = SubResource("StyleBoxTexture_5f2lw")
+script = ExtResource("2_142xt")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2066504234]
+layout_mode = 2
+
+[node name="Texto" type="Label" parent="VBoxContainer" unique_id=446714821]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_lg0lk")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=350285315]
+layout_mode = 2
+alignment = 1
+
+[node name="BotonSi" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1854333092]
+layout_mode = 2
+text = "Si"
+flat = true
+
+[node name="BotonNo" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=11434411]
+layout_mode = 2
+text = "No"
+flat = true

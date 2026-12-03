@@ -305,3 +305,8 @@ animation = &"Attack1"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=212090671]
 position = Vector2(-0.5, -1.5)
 shape = SubResource("RectangleShape2D_5f2lw")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1674614937]
+position = Vector2(195, -95)
+scale = Vector2(1.0399997, 1)
+process_callback = 0

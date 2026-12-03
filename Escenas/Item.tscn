@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://byqo6ghgvsevd"]
+
+[ext_resource type="Script" uid="uid://dgngqpla1usej" path="res://Scripts/item.gd" id="1_wb5kt"]
+[ext_resource type="Texture2D" uid="uid://c7b6pb15vbj2e" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Big Map/Idle/01.png" id="2_hkcp0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ws1a7"]
+size = Vector2(36, 31)
+
+[node name="Potion" type="Area2D" unique_id=268069844]
+script = ExtResource("1_wb5kt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=412915135]
+texture = ExtResource("2_hkcp0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2026011730]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_ws1a7")
